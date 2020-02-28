@@ -45,4 +45,7 @@ Host Raspberry3#03
 
 ## Externe verbinding opzetten
 
+Klik links op het icoontje van de 'Remote Explorer'  
+Start de verbinding door op het icoontje achter de door jou gekozen Raspberry Pi verbinding te klikken
+[[/images/selecteer_verbinding.png|selecteer verbinding]]
 TODO: screenshot wachtwoord invullen
