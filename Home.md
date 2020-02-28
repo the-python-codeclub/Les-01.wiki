@@ -1,10 +1,22 @@
-Om een externe verbing op te zetten naar de rapberry pi moet er een extensie worden geinstalleerd in viusual studio code.  
-open visual studio code en voer onderstaande stappen uit.  
+Om een externe verbinding op te zetten naar de rapberry pi moet er een extensie worden geinstalleerd in viusual studio code.  
+Open Visual Studio Code en voer onderstaande stappen uit.  
 
-1: klik links op het extensions icoon
-2: type boven in de zoekbalk: ssh
-3: selecteer in de zoekresultaten op 'Remote - SSH' 
-4: klik op 'install'
+1: Klik links op het extensions icoon
+2: Type boven in de zoekbalk: ssh
+3: Selecteer in de zoekresultaten op 'Remote - SSH' 
+4: Klik op 'install'
 
 [[/images/ssh_extension.png|installeren ssh extensie]]
 
+externe verbindingen toevoegen:  
+
+klik op de F1 functie-toest (voor een aantal gebruikers geld Fn+F1) 
+In de popup die boven in het scherm verschijnt type je: Remote SSH: Open Configuration File ...  
+Visual Studio Code werkt met autocompletion, je kan na een aantal letters de juiste optie aanklikken  
+[[/images/open_remote_ssh_config.png|open remote ssh config]]
+Na het aanklikken van 'Remote SSH: Open Configuration File ...' moet je kiezen wel bestand je wilt openen.  
+Kies: C:\Users\Jouw_Username\.ssh\config
+
+[[/images/selecteer_config_file.png|selecteer config file]]
+
+Plak onderstaande configuraie in het bestand en Sla het bestand op.
