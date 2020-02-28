@@ -1,4 +1,5 @@
-Om een externe verbing op te zetten naar de rapberry pi moet er een extensie worden geinstalleerd in viusual studio code.  
+Om een externe verbing op te zetten naar de rapberry pi moet er een extensie worden geinstalleerd in Visual Studio Code.  
+  
 open visual studio code en voer onderstaande stappen uit.  
 
 1: klik links op het extensions icoon  
