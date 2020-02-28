@@ -3,10 +3,10 @@
 Om een externe verbinding op te zetten naar de rapberry pi moet er een extensie worden geinstalleerd in visual studio code.  
 Open Visual Studio Code en voer onderstaande stappen uit.  
 
-1: Klik links op het extensions icoon
-2: Type boven in de zoekbalk: ssh
-3: Selecteer in de zoekresultaten op 'Remote - SSH' 
-4: Klik op 'install'
+1: Klik links op het extensions icoon  
+2: Type boven in de zoekbalk: ssh  
+3: Selecteer in de zoekresultaten op 'Remote - SSH'   
+4: Klik op 'install'  
 
 [[/images/ssh_extension.png|installeren ssh extensie]]
 
@@ -42,6 +42,8 @@ Host Raspberry3#03
     user pi  
     port 22  
 
+P.S.Het kan voorkomen dat een verbinding niet langer werkt omdat een Pi een ander IP-adres heeft gekregen.  
+Je zult dan de configuratie even moeten aanpassen in https://github.com/the-python-codeclub/Les-01/wiki  
 
 ## Externe verbinding opzetten
 
