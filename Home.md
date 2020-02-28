@@ -1,4 +1,4 @@
-## Extensie installeren in Microsoft Visual Studio Code  
+# Extensie installeren in Microsoft Visual Studio Code  
 
 Om een externe verbinding op te zetten naar de rapberry pi moet er een extensie worden geinstalleerd in visual studio code.  
 Open Visual Studio Code en voer onderstaande stappen uit.  
