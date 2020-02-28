@@ -16,9 +16,11 @@ Visual Studio Code werkt met autocompletion, je kan na een aantal letters de jui
 
 [[/images/open_remote_ssh_config.png|open remote ssh config]]  
 
-Na het aanklikken van 'Remote SSH: Open Configuration File ...' selecteer je welk bestand je wilt openen.  
+
+Vervolgens selecteer je welk bestand je wilt openen.  
 Kies: C:\Users\Jouw_Username\.ssh\config  
 
 [[/images/selecteer_config_file.png|selecteer config file]]  
+
 
 Plak onderstaande configuraie in het bestand en Sla het bestand op.
