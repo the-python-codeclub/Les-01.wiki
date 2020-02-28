@@ -25,7 +25,7 @@ Kies: C:\Users\Jouw_Username\.ssh\config
 
 Plak onderstaande configuratie in het bestand en Sla het bestand op.  
 
-`Host Raspberry3#01  
+Host Raspberry3#01  
     HostName 10.42.0.176  
     user pi  
     port 22  
@@ -36,4 +36,4 @@ Host Raspberry3#02
 Host Raspberry3#03  
     HostName 10.42.0.119  
     user pi  
-    port 22`  
+    port 22  
