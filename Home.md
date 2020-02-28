@@ -42,8 +42,8 @@ Host Raspberry3#03
     user pi  
     port 22  
 
-P.S.Het kan voorkomen dat een verbinding niet langer werkt omdat een Pi een ander IP-adres heeft gekregen.  
-Je zult dan de configuratie even moeten aanpassen in C:\Users\Jouw_Username\.ssh\config    
+P.S.Het kan voorkomen dat een verbinding niet langer werkt omdat een Pi een ander IP-adres heeft gekregen. 
+Je zult dan de configuratie even moeten aanpassen.    
 
 ## Externe verbinding opzetten
 
