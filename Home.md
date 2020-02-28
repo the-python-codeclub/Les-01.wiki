@@ -1,6 +1,6 @@
 ## Extensie installeren in Microsoft Visual Studio Code  
 
-Om een externe verbinding op te zetten naar de rapberry pi moet er een extensie worden geinstalleerd in viusual studio code.  
+Om een externe verbinding op te zetten naar de rapberry pi moet er een extensie worden geinstalleerd in visual studio code.  
 Open Visual Studio Code en voer onderstaande stappen uit.  
 
 1: Klik links op het extensions icoon
@@ -10,7 +10,7 @@ Open Visual Studio Code en voer onderstaande stappen uit.
 
 [[/images/ssh_extension.png|installeren ssh extensie]]
 
-## externe verbindingen toevoegen:  
+## Externe verbindingen toevoegen:  
 
 klik op de F1 functie-toest (voor een aantal gebruikers geld Fn+F1)  
 In de popup die boven in het scherm verschijnt type je: Remote SSH: Open Configuration File ...  
@@ -41,3 +41,8 @@ Host Raspberry3#03
     HostName 10.42.0.119  
     user pi  
     port 22  
+
+
+## Externe verbinding opzetten
+
+TODO: screenshot wachtwoord invullen
