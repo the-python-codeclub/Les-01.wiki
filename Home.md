@@ -8,15 +8,17 @@ Open Visual Studio Code en voer onderstaande stappen uit.
 
 [[/images/ssh_extension.png|installeren ssh extensie]]
 
-externe verbindingen toevoegen:  
+## externe verbindingen toevoegen:  
 
-klik op de F1 functie-toest (voor een aantal gebruikers geld Fn+F1) 
+klik op de F1 functie-toest (voor een aantal gebruikers geld Fn+F1)  
 In de popup die boven in het scherm verschijnt type je: Remote SSH: Open Configuration File ...  
 Visual Studio Code werkt met autocompletion, je kan na een aantal letters de juiste optie aanklikken  
-[[/images/open_remote_ssh_config.png|open remote ssh config]]
-Na het aanklikken van 'Remote SSH: Open Configuration File ...' moet je kiezen wel bestand je wilt openen.  
-Kies: C:\Users\Jouw_Username\.ssh\config
 
-[[/images/selecteer_config_file.png|selecteer config file]]
+[[/images/open_remote_ssh_config.png|open remote ssh config]]  
+
+Na het aanklikken van 'Remote SSH: Open Configuration File ...' moet je kiezen wel bestand je wilt openen.  
+Kies: C:\Users\Jouw_Username\.ssh\config  
+
+[[/images/selecteer_config_file.png|selecteer config file]]  
 
 Plak onderstaande configuraie in het bestand en Sla het bestand op.
