@@ -23,7 +23,7 @@ Kies: C:\Users\Jouw_Username\.ssh\config
 [[/images/selecteer_config_file.png|selecteer config file]]  
 
 
-Plak onderstaande configuratie in het bestand en Sla het bestand op.  
+Plak onderstaande configuratie in het bestand en sla het bestand op.  
 
 Host Raspberry3#01  
     HostName 10.42.0.176  
