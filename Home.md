@@ -12,7 +12,7 @@ Open Visual Studio Code en voer onderstaande stappen uit.
 
 ## Externe verbindingen toevoegen:  
 
-klik op de F1 functie-toest (voor een aantal gebruikers geld Fn+F1)  
+klik op de F1 functie-toets (voor een aantal gebruikers geld Fn+F1)  
 In de popup die boven in het scherm verschijnt type je: Remote SSH: Open Configuration File ...  
 Visual Studio Code werkt met autocompletion, je kan na een aantal letters de juiste optie aanklikken  
 
