@@ -29,17 +29,17 @@ Plak onderstaande configuratie in het bestand en sla het bestand op.
 
 Host Raspberry3#01  
     HostName 10.42.0.176  
-    user pi  
+    user <KadasterUserName>  
     port 22  
 
 Host Raspberry3#02  
     HostName 10.42.0.252  
-    user pi  
+    user <KadasterUserName>  
     port 22  
 
 Host Raspberry3#03  
     HostName 10.42.0.119  
-    user pi  
+    user <KadasterUserName>    
     port 22  
 
 P.S.Het kan voorkomen dat een verbinding niet langer werkt omdat een Pi een ander IP-adres heeft gekregen. 
