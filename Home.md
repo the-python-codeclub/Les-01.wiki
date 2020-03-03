@@ -47,7 +47,16 @@ Je moet dan even het het ipadres wijzigen in C:\Users\Jouw_Username\.ssh\config.
 
 ## Externe verbinding opzetten
 
-Klik links op het icoontje van de 'Remote Explorer'  
-Start de verbinding door op het icoontje achter de door jou gekozen Raspberry Pi verbinding te klikken
-[[/images/selecteer_verbinding.png|selecteer verbinding]]
-TODO: screenshot wachtwoord invullen
+Start de 'Remote Explorer' door links op het 'Remote Explorer' icoon te klikken.  
+Selecteer de gewenste Raspberry Pi en start de verbindings-opbouw door op het icoontje achter de door jou gekozen verbinding te klikken.  
+
+[[/images/selecteer_verbinding.png|selecteer verbinding]]  
+
+De eerste keer dat je een verbinding opzet er toestemming gevraagd om een authorisatie-sleutel op je systeem op te slaan.wordt er om een, selecteer 'Continue' om verder te gaan.  
+
+[[/images/ssh_key.png|bevestig ssh key]]  
+
+Nadat de ssh key is weggeschreven naar je laptop wordt er gevraagd je wachtwoord in te voeren. Dit is voor iedere gebruiker "kadaster". Nadat je het wachtwoord hebt ingetypt bevestig je door op Enter te klikken.  
+
+[[/images/wachtwoord.png|wachtwoord invoeren]]  
+
